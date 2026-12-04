@@ -1,26 +1,3 @@
-27
-2026-11-09 ES long | win | 1.55
-2026-11-09 ES long | no fill | 
-2026-11-10 ES long | canceled (RTH open 7523 below 7556 before fill) | 0
-2026-11-11 ES long | skipped (levels published 11:47 ET, after the 09:45 fetch cutoff and 11:00 entry cutoff);  | 0
-2026-11-12 GC short | no fill (GC never retested 3960 after 8:30/9:30; post-8:30 high ~3922, fell to 3856.7 low, | 0
-2026-11-13 NG short | no fill (NG high 3.276 between 10:30-12:00 ET, never reached 3.290; Yahoo NG=F 5m) | 0
-2026-11-16 NQ short | no fill (NQ RTH high 27716.25 at 09:45, never reached 27730 entry before 11:00 cancel; can | 0
-2026-11-17 GC short | loss (filled 09:35 at 3872 on bounce to 3875.5; low after fill 3856.9 never reached 3848 t | -1
-2026-11-18 GC short | canceled (GC traded above 3775 cancel before fill: 3789.9 at 09:05, 3781.9 in 09:30 bar; t | 0
-2026-11-19 NQ long | win | 1.56
-2026-11-19 MNQ long | win | 1.56
-2026-11-20 NQ short | canceled (NQ traded 26339.25 at 09:29 ET, above the 26300 cancel, before any fill; shadow: | 0
-2026-11-23 CL (MCL) short | win (filled 09:30 at 82.05 on the open, 9:30 bar high 82.06, high after fill 82.19 never n | 1.67
-2026-11-24 SI (SIL) short | unfilled (SI never bounced to 42.40: 9:30-15:55 high 42.265 at 09:46; no fill by 09:55 can | 0
-2026-11-25 SI (SIL) short | unfilled (SI opened 9:30 at 39.45 high and never bounced to 40.20 before the 09:55 cancel; | 0
-2026-11-26 none none | no trade | 0
-2026-11-27 none none | no trade | 0
-2026-11-30 SI (SIL) short | unfilled (SI never bounced to 43.80: 9:30-10:30 high 43.525, no fill by 10:30 cancel; shad | 0
-2026-12-01 SI (SIL) short | unfilled (SI never bounced to 44.35: 9:30-9:45 high 43.88, no fill by 09:45 cancel; shadow | 0
-2026-12-02 CL (MCL) short | stopped (filled 87.45 on the 9:30 open bar, stop 88.05 hit 10:14 on an 88.09 high, -1R; af | -1
-2026-12-03 CL (MCL) short | unfilled (CL never bounced to 85.20 before the 09:45 cancel: 9:30-9:45 high 85.15; shadow: | 0
-2026-12-04 CL (MCL) short | open | 
 # Trade of the Day levels (SIM). Times are US/Eastern.
 date=2026-12-04
 instrument=CL
