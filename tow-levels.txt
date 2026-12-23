@@ -9,6 +9,6 @@ stop=7300.00
 target=7480.00
 cancelPrice=7300.00
 chaseCancelPrice=7475.00
-cancelDateTime=2026-12-23 08:25
+cancelDateTime=2026-12-24 12:50
 flatDateTime=2026-12-24 12:55
 quantity=1
