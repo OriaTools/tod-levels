@@ -1,13 +1,13 @@
 # Trade of the Day levels (SIM). Times are US/Eastern.
-date=2026-12-29
-instrument=CL
+date=2026-12-30
+instrument=SIL
 direction=short
 entryMode=retest
-entry=80.00
-retestBuffer=0.1
-stop=80.40
-target=79.35
-cancelPrice=80.35
+entry=41.15
+retestBuffer=0.05
+stop=41.40
+target=40.75
+cancelPrice=41.35
 cancelTime=11:00
 flatTime=15:55
 quantity=1
